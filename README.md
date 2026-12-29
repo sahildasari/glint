@@ -2,17 +2,49 @@
 
 A fast keyboard launcher for GNOME Shell 46. Press `Ctrl+Space` and type.
 
-| Type | What happens |
+## Features
+
+### Search
+
+- **Most used apps:** your top 6 are listed before you type.
+- **Apps:** names that start with your text come first, then the apps you use most.
+- **Files, settings and more:** results from the search providers enabled under Search in GNOME Settings.
+- **System actions:** `lock`, `suspend`, `power off` and so on.
+
+### Calculator
+
+Type a calculation such as `12*8` and press `Enter` to copy the answer.
+
+- Operators: `+ - * /`, brackets, powers (`2^10`), percentages (`20% * 50`) and remainders (`20 % 3`)
+- Functions: `sqrt`, `abs`, `round`, `floor`, `ceil`, `ln`, `log`, `sin`, `cos`, `tan` (angles in radians)
+- Constants: `pi`, `e`
+
+### Web search
+
+| Type | Searches |
 |---|---|
-| nothing | Your most used apps |
-| `fire` | Matching apps, plus files, settings and anything else from the GNOME search providers you have enabled |
-| `12*8`, `sqrt(2)`, `20% * 50` | The answer. `Enter` copies it |
-| `lock`, `suspend` | System actions |
-| `g cats` | Web search. Prefixes: `d` DuckDuckGo, `g` Google, `yt` YouTube, `w` Wikipedia, `gh` GitHub, `m` OpenStreetMap |
+| `g cats` | Google |
+| `yt music` | YouTube |
+| `w penguins` | Wikipedia |
+| `gh linux` | GitHub |
+| `m paris` | OpenStreetMap |
+| `d news` | DuckDuckGo |
 
-`↑` `↓` or `Tab` move, `Enter` opens, `Ctrl+Enter` opens a new window, `Esc` closes.
+Without a prefix, the last result searches DuckDuckGo for your text.
 
-The accent color, theme, width, position and shortcut are in the preferences.
+### Keys
+
+| Key | Action |
+|---|---|
+| `Ctrl+Space` | Open or close Glint |
+| `↑` `↓` or `Tab` | Move through the results |
+| `Enter` | Open the selected result |
+| `Ctrl+Enter` | Open a new window, if the app supports it |
+| `Esc` | Close |
+
+### Preferences
+
+Shortcut, theme (system, dark or light), width, distance from the top, and the color of the text cursor and selected text.
 
 ## Privacy
 
