@@ -15,8 +15,8 @@
       <summary>Color theme</summary>
     </key>
     <key name="accent-color" type="s">
-      <default>'#7c5cff'</default>
-      <summary>Accent color as #rrggbb</summary>
+      <default>'#3584e4'</default>
+      <summary>Color of the text cursor and selected text, as #rrggbb</summary>
     </key>
     <key name="width" type="i">
       <range min="480" max="960"/>

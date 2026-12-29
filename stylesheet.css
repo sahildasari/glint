@@ -1,12 +1,14 @@
 .glint-window {
-  background-color: rgba(22, 22, 28, 0.96);
-  border: 1px solid transparent;
-  border-radius: 18px;
-  color: #f4f4f8;
+  background-color: #242424;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  box-shadow: 0 8px 28px 0 rgba(0, 0, 0, 0.4);
+  color: #f2f2f2;
 }
 .glint-window.glint-light {
-  background-color: rgba(252, 252, 254, 0.98);
-  color: #1c1c22;
+  background-color: #fafafa;
+  border-color: rgba(0, 0, 0, 0.14);
+  color: #242424;
 }
 
 .glint-entry,
@@ -14,9 +16,9 @@
 .glint-entry:focus {
   background-color: transparent;
   border: none;
-  border-radius: 18px 18px 0 0;
+  border-radius: 14px 14px 0 0;
   box-shadow: none !important;
-  color: #f4f4f8;
+  color: #f2f2f2;
   selected-color: #ffffff;
   font-size: 21px;
   font-weight: 400;
@@ -26,17 +28,21 @@
 .glint-light .glint-entry,
 .glint-light .glint-entry:hover,
 .glint-light .glint-entry:focus {
-  color: #1c1c22;
+  color: #242424;
 }
 .glint-entry StLabel.hint-text {
-  color: rgba(244, 244, 248, 0.42);
+  color: rgba(255, 255, 255, 0.42);
 }
 .glint-light .glint-entry StLabel.hint-text {
-  color: rgba(28, 28, 34, 0.5);
+  color: rgba(0, 0, 0, 0.5);
 }
 .glint-search-icon {
+  color: rgba(255, 255, 255, 0.6);
   icon-size: 22px;
   padding-right: 12px;
+}
+.glint-light .glint-search-icon {
+  color: rgba(0, 0, 0, 0.55);
 }
 
 .glint-scroll {
@@ -47,21 +53,24 @@
   border-top-color: rgba(0, 0, 0, 0.08);
 }
 .glint-section {
-  color: rgba(244, 244, 248, 0.5);
+  color: rgba(255, 255, 255, 0.5);
   font-size: 11px;
   font-weight: 700;
   padding: 10px 12px 4px 12px;
 }
 .glint-light .glint-section {
-  color: rgba(28, 28, 34, 0.58);
+  color: rgba(0, 0, 0, 0.58);
 }
 
 .glint-highlight {
-  border: 1px solid transparent;
-  border-radius: 11px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+.glint-light .glint-highlight {
+  background-color: rgba(0, 0, 0, 0.08);
 }
 .glint-row {
-  border-radius: 11px;
+  border-radius: 8px;
   padding: 7px 12px;
 }
 .glint-row-box {
@@ -72,22 +81,22 @@
   font-weight: 500;
 }
 .glint-subtitle {
-  color: rgba(244, 244, 248, 0.5);
+  color: rgba(255, 255, 255, 0.5);
   font-size: 13px;
 }
 .glint-light .glint-subtitle {
-  color: rgba(28, 28, 34, 0.58);
+  color: rgba(0, 0, 0, 0.58);
 }
 .glint-badge {
   background-color: rgba(255, 255, 255, 0.1);
   border-radius: 6px;
-  color: rgba(244, 244, 248, 0.75);
+  color: rgba(255, 255, 255, 0.75);
   font-size: 11px;
   padding: 2px 8px;
 }
 .glint-light .glint-badge {
   background-color: rgba(0, 0, 0, 0.07);
-  color: rgba(28, 28, 34, 0.7);
+  color: rgba(0, 0, 0, 0.7);
 }
 .glint-answer {
   padding: 12px;
@@ -102,7 +111,7 @@
 
 .glint-footer {
   background-color: rgba(255, 255, 255, 0.04);
-  border-radius: 0 0 17px 17px;
+  border-radius: 0 0 13px 13px;
   padding: 8px 16px;
   spacing: 6px;
 }
@@ -112,19 +121,19 @@
 .glint-key {
   background-color: rgba(255, 255, 255, 0.1);
   border-radius: 5px;
-  color: rgba(244, 244, 248, 0.75);
+  color: rgba(255, 255, 255, 0.75);
   font-size: 11px;
   padding: 1px 7px;
 }
 .glint-light .glint-key {
   background-color: rgba(0, 0, 0, 0.07);
-  color: rgba(28, 28, 34, 0.7);
+  color: rgba(0, 0, 0, 0.7);
 }
 .glint-key-action {
-  color: rgba(244, 244, 248, 0.5);
+  color: rgba(255, 255, 255, 0.5);
   font-size: 11px;
   padding: 1px 10px 1px 0;
 }
 .glint-light .glint-key-action {
-  color: rgba(28, 28, 34, 0.58);
+  color: rgba(0, 0, 0, 0.58);
 }

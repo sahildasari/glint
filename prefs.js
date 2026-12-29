@@ -107,7 +107,11 @@ export default class GlintPreferences extends ExtensionPreferences {
                 .map(c => Math.round(c * 255).toString(16).padStart(2, '0')).join('');
             settings.set_string('accent-color', `#${hex}`);
         });
-        const accent = new Adw.ActionRow({title: 'Accent color', activatable_widget: button});
+        const accent = new Adw.ActionRow({
+            title: 'Accent color',
+            subtitle: 'Text cursor and selected text',
+            activatable_widget: button,
+        });
         accent.add_suffix(button);
         group.add(accent);
 
