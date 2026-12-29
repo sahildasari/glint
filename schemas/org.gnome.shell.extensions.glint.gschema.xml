@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.glint" path="/org/gnome/shell/extensions/glint/">
+    <key name="toggle-shortcut" type="as">
+      <default>['&lt;Control&gt;space']</default>
+      <summary>Shortcut that opens and closes Glint</summary>
+    </key>
+    <key name="theme" type="s">
+      <choices>
+        <choice value="system"/>
+        <choice value="dark"/>
+        <choice value="light"/>
+      </choices>
+      <default>'system'</default>
+      <summary>Color theme</summary>
+    </key>
+    <key name="accent-color" type="s">
+      <default>'#7c5cff'</default>
+      <summary>Accent color as #rrggbb</summary>
+    </key>
+    <key name="width" type="i">
+      <range min="480" max="960"/>
+      <default>680</default>
+      <summary>Width of the window in pixels</summary>
+    </key>
+    <key name="position" type="i">
+      <range min="5" max="40"/>
+      <default>20</default>
+      <summary>Distance from the top of the screen, in percent</summary>
+    </key>
+  </schema>
+</schemalist>

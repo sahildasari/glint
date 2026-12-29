@@ -1,0 +1,8 @@
+{
+  "uuid": "glint@sahildasari.github.io",
+  "name": "Glint",
+  "description": "A fast keyboard launcher. Press Ctrl+Space and type to open apps, files and settings, do quick maths, or search the web.\n\n* Your most used apps, ready before you type\n* Results from the GNOME search providers you have enabled\n* Calculator: type 12*8 and press Enter to copy the answer\n* Web shortcuts: g, yt, w, gh and more\n* Choose the accent colour, theme, width and position\n\nClipboard: Glint writes to the clipboard when you press Enter on a calculator answer or on a result that offers text to copy. It never reads the clipboard.\n\nGlint is a fork of Spotlight by itsnin.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.glint",
+  "url": "https://github.com/sahildasari/glint"
+}
