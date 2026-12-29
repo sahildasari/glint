@@ -44,7 +44,7 @@ Without a prefix, the last result searches DuckDuckGo for your text.
 
 ### Preferences
 
-Shortcut, theme (system, dark or light), width, distance from the top, and the color of the text cursor and selected text.
+Shortcut, opening with the Super key instead of the overview, theme (system, dark or light), width, distance from the top, and the color of the text cursor and selected text.
 
 ## Privacy
 

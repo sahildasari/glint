@@ -5,6 +5,10 @@
       <default>['&lt;Control&gt;space']</default>
       <summary>Shortcut that opens and closes Glint</summary>
     </key>
+    <key name="use-super-key" type="b">
+      <default>false</default>
+      <summary>Open Glint with the Super key instead of the overview</summary>
+    </key>
     <key name="theme" type="s">
       <choices>
         <choice value="system"/>

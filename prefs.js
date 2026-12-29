@@ -37,6 +37,13 @@ export default class GlintPreferences extends ExtensionPreferences {
         row.add_suffix(reset);
         group.add(row);
 
+        const superKey = new Adw.SwitchRow({
+            title: 'Open with the Super key',
+            subtitle: 'Replaces opening the overview',
+        });
+        settings.bind('use-super-key', superKey, 'active', Gio.SettingsBindFlags.DEFAULT);
+        group.add(superKey);
+
         const update = () => {
             label.accelerator = settings.get_strv('toggle-shortcut')[0] ?? '';
         };
