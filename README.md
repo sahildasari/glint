@@ -2,6 +2,8 @@
 
 A fast keyboard launcher for GNOME Shell 46. Press `Ctrl+Space` and type.
 
+https://github.com/user-attachments/assets/295541ed-556b-47a5-b2dd-506c550ce2ca
+
 ## Features
 
 ### Search
